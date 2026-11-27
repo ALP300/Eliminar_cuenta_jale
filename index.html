@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Eliminar tu cuenta de Jale</title>
+    <meta name="description"
+        content="Cómo eliminar tu cuenta de la app Jale y qué pasa con tus datos: qué se borra, qué se conserva y por cuánto tiempo." />
+    <meta name="robots" content="index,follow" />
+    <style>
+        :root {
+            --bg: #ffffff;
+            --surface: #faf8fc;
+            --line: #e8e1ef;
+            --ink: #1a1025;
+            --text: #4a4458;
+            --muted: #6b6480;
+            --brand: #5f0095;
+            --ok-bg: #e7f8f1;
+            --ok: #047857;
+            --keep-bg: #fff4e0;
+            --keep: #8a5300;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg: #0b0910;
+                --surface: #16131d;
+                --line: #2a2533;
+                --ink: #f4f1f8;
+                --text: #cdc6d8;
+                --muted: #9a93a8;
+                --brand: #c58cf0;
+                --ok-bg: #0f2a20;
+                --ok: #34d399;
+                --keep-bg: #2b2112;
+                --keep: #ffc46b;
+            }
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: var(--bg);
+            color: var(--text);
+            font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+            font-size: 16px;
+            line-height: 1.55;
+        }
+
+        main {
+            max-width: 760px;
+            margin: 0 auto;
+            padding: 32px 16px 56px;
+        }
+
+        .marca {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 28px;
+            font-weight: 800;
+            font-size: 20px;
+            color: var(--ink);
+            text-decoration: none;
+        }
+
+        .marca span {
+            display: grid;
+            place-items: center;
+            width: 34px;
+            height: 34px;
+            border-radius: 10px;
+            background: #5f0095;
+            color: #fff;
+            font-size: 18px;
+        }
+
+        h1 {
+            margin: 0 0 8px;
+            font-size: clamp(28px, 6vw, 38px);
+            line-height: 1.1;
+            color: var(--ink);
+        }
+
+        .intro {
+            margin: 0 0 28px;
+            color: var(--muted);
+        }
+
+        section {
+            margin-bottom: 20px;
+            padding: 20px;
+            background: var(--surface);
+            border: 1px solid var(--line);
+            border-radius: 16px;
+        }
+
+        h2 {
+            margin: 0 0 14px;
+            font-size: 19px;
+            color: var(--ink);
+        }
+
+        ol.pasos {
+            margin: 0;
+            padding-left: 22px;
+            display: grid;
+            gap: 10px;
+        }
+
+        ol.pasos li::marker {
+            color: var(--brand);
+            font-weight: 800;
+        }
+
+        strong {
+            color: var(--ink);
+        }
+
+        a {
+            color: var(--brand);
+        }
+
+        .boton {
+            display: inline-block;
+            margin-top: 16px;
+            padding: 12px 18px;
+            background: #5f0095;
+            color: #fff;
+            border-radius: 12px;
+            font-weight: 700;
+            text-decoration: none;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 15px;
+        }
+
+        th,
+        td {
+            padding: 12px 10px;
+            border-top: 1px solid var(--line);
+            text-align: left;
+            vertical-align: top;
+        }
+
+        th {
+            border-top: 0;
+            font-size: 13px;
+            text-transform: uppercase;
+            letter-spacing: .04em;
+            color: var(--muted);
+        }
+
+        td:first-child {
+            font-weight: 600;
+            color: var(--ink);
+            width: 42%;
+        }
+
+        .etiqueta {
+            display: inline-block;
+            margin-bottom: 4px;
+            padding: 2px 9px;
+            border-radius: 999px;
+            font-size: 12px;
+            font-weight: 700;
+        }
+
+        .borra {
+            background: var(--ok-bg);
+            color: var(--ok);
+        }
+
+        .conserva {
+            background: var(--keep-bg);
+            color: var(--keep);
+        }
+
+        ul.plazos {
+            margin: 0 0 12px;
+            padding-left: 20px;
+            display: grid;
+            gap: 8px;
+        }
+
+        footer {
+            margin-top: 28px;
+            font-size: 14px;
+            color: var(--muted);
+        }
+
+        @media (max-width: 600px) {
+            section {
+                padding: 16px;
+            }
+
+            thead {
+                display: none;
+            }
+
+            table,
+            tbody,
+            tr,
+            td {
+                display: block;
+                width: 100%;
+            }
+
+            tr {
+                padding: 12px 0;
+                border-top: 1px solid var(--line);
+            }
+
+            tr:first-child {
+                border-top: 0;
+            }
+
+            td {
+                padding: 2px 0;
+                border: 0;
+            }
+
+            td:first-child {
+                width: 100%;
+                margin-bottom: 4px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <main>
+        <a class="marca" href="https://jales-web.onrender.com/"><span>J</span> Jale</a>
+
+        <h1>Eliminar tu cuenta de Jale</h1>
+        <p class="intro">Cómo borrar tu cuenta de la app <strong>Jale</strong> y qué pasa con tus datos.</p>
+
+        <section>
+            <h2>Cómo eliminar tu cuenta</h2>
+            <ol class="pasos">
+                <li>Abre la app <strong>Jale</strong> o entra a <strong>jales-web.onrender.com</strong> e <strong>inicia
+                        sesión</strong> con tu cuenta.</li>
+                <li>Toca tu nombre o tu foto (arriba a la derecha; en el celular, en el menú ☰) y entra a <strong>Mi
+                        cuenta</strong>.</li>
+                <li>Baja hasta el final, toca <strong>Eliminar mi cuenta</strong> y confírmalo. Tu cuenta se elimina en
+                    ese momento y se cierra tu sesión.</li>
+            </ol>
+            <a class="boton" href="https://jales-web.onrender.com/entrar?next=%2Fcuenta">Iniciar sesión para
+                eliminarla</a>
+        </section>
+
+        <section>
+            <h2>Si ya no puedes entrar a tu cuenta</h2>
+            <p style="margin:0">Si olvidaste tu contraseña, recupérala en <a
+                    href="https://jales-web.onrender.com/olvide">Olvidé mi contraseña</a> (te enviamos un código a tu
+                correo) y luego sigue los pasos de arriba. Si entras con Google, usa “Continuar con Google” con esa
+                misma cuenta.</p>
+        </section>
+
+        <section>
+            <h2>Qué datos se borran y cuáles se conservan</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Dato</th>
+                        <th>Qué pasa</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Cuenta: nombre, correo, contraseña y foto de perfil</td>
+                        <td><span class="etiqueta borra">Se borra</span><br />Al instante.</td>
+                    </tr>
+                    <tr>
+                        <td>Perfil: documento de identidad, celular, distrito e introducción</td>
+                        <td><span class="etiqueta borra">Se borra</span><br />Al instante.</td>
+                    </tr>
+                    <tr>
+                        <td>CV en PDF</td>
+                        <td><span class="etiqueta borra">Se borra</span><br />Al instante, también el archivo guardado.
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Preferencias, notificaciones y disponibilidad en el radar</td>
+                        <td><span class="etiqueta borra">Se borra</span><br />Al instante.</td>
+                    </tr>
+                    <tr>
+                        <td>Empresa registrada (RUC, razón social, contacto)</td>
+                        <td><span class="etiqueta borra">Se borra</span><br />Al instante.</td>
+                    </tr>
+                    <tr>
+                        <td>Postulaciones pendientes o no elegidas</td>
+                        <td><span class="etiqueta borra">Se borra</span><br />Al instante.</td>
+                    </tr>
+                    <tr>
+                        <td>Postulaciones aceptadas o completadas</td>
+                        <td><span class="etiqueta conserva">Se conserva anonimizado</span><br />Sin tu nombre, celular
+                            ni mensaje (figura como “Usuario eliminado”), para el historial de la empresa. Se borra a
+                            los 12 meses.</td>
+                    </tr>
+                    <tr>
+                        <td>Jales que publicaste</td>
+                        <td><span class="etiqueta conserva">Se conserva anonimizado</span><br />Se cierran al instante
+                            (dejan de verse) y se borra su celular de contacto. Se borran del todo a los 12 meses.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section>
+            <h2>Plazos de conservación</h2>
+            <ul class="plazos">
+                <li><strong>Al instante:</strong> tu cuenta y tus datos personales dejan de existir en Jale.</li>
+                <li><strong>Hasta 12 meses:</strong> las postulaciones aceptadas o completadas y los jales que
+                    publicaste se guardan sin datos personales y luego se borran por completo.</li>
+                <li><strong>Hasta 30 días:</strong> pueden quedar copias de seguridad de la base de datos, que se
+                    reemplazan solas; no se usan para nada más.</li>
+            </ul>
+            <p style="margin:0">Eliminar la cuenta no se puede deshacer: si vuelves a Jale, tendrás que crear una cuenta
+                nueva.</p>
+        </section>
+
+        <footer>© Jale · Esta página explica cómo solicitar la eliminación de tu cuenta y de los datos asociados.
+        </footer>
+    </main>
+</body>
+
+</html>
